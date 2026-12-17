@@ -1,0 +1,62 @@
+.v3d { display: grid; grid-template-columns: minmax(0, 1fr) 330px; gap: 1rem; min-height: 520px; }
+.v3d-stage {
+  position: relative; min-height: 520px; border-radius: 12px; overflow: hidden;
+  background: radial-gradient(ellipse at 50% 30%, #101a2c, #07090f 70%); border: 1px solid var(--border);
+}
+.v3d-stage canvas { position: absolute; inset: 0; width: 100%; height: 100%; display: block; cursor: grab; }
+.v3d-stage canvas:active { cursor: grabbing; }
+.v3d-fallback { position: absolute; inset: 0; display: grid; place-items: center; padding: 2rem; text-align: center; color: var(--muted); }
+.v3d-pin {
+  position: absolute; left: 0; top: 0; display: flex; align-items: center; gap: 0.4rem; margin: -13px 0 0 -13px;
+  pointer-events: auto; transition: opacity 0.2s; z-index: 2; will-change: transform;
+}
+.v3d-pin.behind { opacity: 0.25; }
+.v3d-pin.behind .v3d-pin-label { display: none; }
+.v3d-pin-dot {
+  display: grid; place-items: center; width: 26px; height: 26px; border-radius: 50%; font-size: 0.72rem; font-weight: 700;
+  background: rgb(7 12 22 / 0.85); color: var(--primary); border: 1.5px solid var(--primary);
+  box-shadow: 0 0 0 4px rgb(34 211 238 / 0.15), 0 0 18px rgb(34 211 238 / 0.45);
+}
+.v3d-pin:hover .v3d-pin-dot, .v3d-pin.active .v3d-pin-dot { background: var(--primary); color: #031018; }
+.v3d-pin.active .v3d-pin-dot { box-shadow: 0 0 0 6px rgb(34 211 238 / 0.25), 0 0 24px rgb(34 211 238 / 0.7); }
+.v3d-pin-label {
+  padding: 0.18rem 0.5rem; border-radius: 6px; font-size: 0.74rem; font-weight: 600; white-space: nowrap;
+  background: rgb(7 12 22 / 0.82); border: 1px solid var(--border-2); color: var(--text); opacity: 0; transform: translateX(-4px); transition: all 0.15s;
+}
+.v3d-pin:hover .v3d-pin-label, .v3d-pin.active .v3d-pin-label { opacity: 1; transform: none; }
+.v3d-toolbar {
+  position: absolute; top: 0.75rem; left: 0.75rem; z-index: 3; display: flex; flex-wrap: wrap; gap: 0.8rem; align-items: center;
+  padding: 0.45rem 0.75rem; border-radius: 10px; background: rgb(7 12 22 / 0.8); border: 1px solid var(--border-2); backdrop-filter: blur(6px);
+}
+.v3d-toolbar .dim { opacity: 0.45; }
+.v3d-reset { padding: 0.3rem 0.6rem; font-size: 0.8rem; }
+.v3d-legend {
+  position: absolute; bottom: 2.4rem; left: 0.75rem; z-index: 3; display: flex; flex-wrap: wrap; gap: 0.35rem 0.8rem; max-width: 80%;
+  padding: 0.45rem 0.7rem; border-radius: 9px; font-size: 0.74rem; color: var(--text-2); background: rgb(7 12 22 / 0.75); border: 1px solid var(--border);
+}
+.v3d-legend span { display: inline-flex; align-items: center; gap: 0.35rem; }
+.v3d-legend i { width: 9px; height: 9px; border-radius: 50%; display: inline-block; }
+.v3d-hint { position: absolute; bottom: 0.6rem; left: 0; right: 0; text-align: center; font-size: 0.74rem; color: var(--muted); pointer-events: none; }
+.v3d-panel { display: flex; flex-direction: column; gap: 0.6rem; max-height: 560px; overflow-y: auto; padding-right: 0.2rem; scrollbar-width: thin; }
+.v3d-panel h4 { font-size: 1.05rem; }
+.v3d-panel p { margin: 0; }
+.v3d-list { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 0.3rem; }
+.v3d-list button { display: flex; gap: 0.7rem; width: 100%; text-align: left; padding: 0.55rem 0.6rem; border-radius: 9px; border: 1px solid transparent; }
+.v3d-list button:hover { background: var(--surface); border-color: var(--border); }
+.v3d-list button > span:last-child { display: flex; flex-direction: column; font-size: 0.88rem; line-height: 1.35; }
+.v3d-num { display: grid; place-items: center; width: 22px; height: 22px; flex-shrink: 0; border-radius: 50%; font-size: 0.7rem; font-weight: 700; color: var(--primary); border: 1px solid color-mix(in srgb, var(--primary) 50%, transparent); }
+.v3d-detail { display: flex; flex-direction: column; gap: 0.75rem; }
+.v3d-detail-nav { display: flex; align-items: center; gap: 0.2rem; }
+.v3d-detail-nav .muted { margin-right: auto; margin-left: 0.3rem; }
+.v3d-detail-nav .icon-btn:first-child { order: 0; }
+.v3d-detail section { padding: 0.7rem 0.8rem; border-radius: 10px; background: var(--surface); border: 1px solid var(--border); }
+.v3d-detail h5 { display: flex; align-items: center; gap: 0.35rem; font-family: var(--font); font-size: 0.74rem; font-weight: 700; letter-spacing: 0.05em; text-transform: uppercase; color: var(--muted); margin-bottom: 0.35rem; }
+.v3d-detail p, .v3d-detail li { font-size: 0.88rem; color: var(--text-2); line-height: 1.5; }
+.v3d-detail ul { margin: 0; padding-left: 1.1rem; display: flex; flex-direction: column; gap: 0.3rem; }
+.v3d-def { background: color-mix(in srgb, var(--good) 6%, var(--surface)) !important; border-color: color-mix(in srgb, var(--good) 25%, transparent) !important; }
+.v3d-def h5 { color: var(--good); }
+@container (max-width: 900px) {
+  .v3d { grid-template-columns: 1fr; }
+  .v3d-stage { min-height: 440px; }
+  .v3d-panel { max-height: none; }
+}

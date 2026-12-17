@@ -1,0 +1,27 @@
+.kr-svg { width: 100%; height: auto; border-radius: 12px; background: radial-gradient(ellipse at 50% 0%, #0f1a2c, #06080d 75%); border: 1px solid var(--border); }
+.kr-ground { stroke: var(--border-2); stroke-width: 1.5; }
+.kr-house { fill: #111a2a; stroke: #33435e; stroke-width: 2; }
+.kr-car { fill: #182338; stroke: var(--primary); stroke-width: 1.5; }
+.kr-wheel { fill: #05070b; stroke: #3b4a63; stroke-width: 3; }
+.kr-range { fill: rgb(34 211 238 / 0.05); stroke: rgb(34 211 238 / 0.35); stroke-dasharray: 4 5; }
+.kr-dist { stroke: var(--muted); stroke-dasharray: 3 4; }
+.kr-label { fill: var(--muted); font-size: 13px; text-anchor: middle; font-family: var(--font); }
+.kr-label.small { font-size: 11px; }
+.kr-key rect { fill: #1e293b; stroke: var(--warn); stroke-width: 2; }
+.kr-key circle { fill: var(--warn); }
+.kr-key, .kr-relay { transition: transform 0.4s; }
+.kr-relay rect { fill: #2a1118; stroke: #f43f5e; stroke-width: 2; }
+.kr-relay text { fill: #fda4af; font-size: 12px; font-weight: 700; text-anchor: middle; font-family: var(--font); }
+.kr-signal { transition: transform 1.4s cubic-bezier(0.45, 0, 0.25, 1); }
+.kr-result circle { stroke-width: 2; }
+.kr-result.open circle { fill: #3b0f1c; stroke: #f43f5e; }
+.kr-result.closed circle { fill: #0d2219; stroke: var(--good); }
+.kr-result text { font-size: 18px; text-anchor: middle; font-weight: 700; fill: var(--text); }
+.kr-steps { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 0.35rem; }
+.kr-steps li { display: flex; gap: 0.6rem; align-items: baseline; padding: 0.45rem 0.7rem; border-radius: 8px; font-size: 0.9rem; color: var(--muted); border: 1px solid transparent; transition: all 0.2s; }
+.kr-steps li.past { color: var(--text-2); }
+.kr-steps li.cur { color: var(--text); background: var(--surface); border-color: var(--border-2); }
+.kr-dot { width: 9px; height: 9px; border-radius: 50%; flex-shrink: 0; transform: translateY(-1px); }
+.kr-final { font-weight: 560; }
+.kr-final.bad { color: #fda4af !important; background: #2a1118; border-color: #4a1d27 !important; }
+.kr-final.good { color: #86efac !important; background: #0d2219; border-color: #164433 !important; }

@@ -1,0 +1,27 @@
+.canlab-top { display: grid; grid-template-columns: repeat(3, 1fr); gap: 0.7rem; }
+.can-state { display: flex; align-items: center; gap: 0.75rem; padding: 0.8rem 0.9rem; border-radius: 11px; background: var(--surface); border: 1px solid var(--border); transition: all 0.25s; }
+.can-state > svg { color: var(--primary); flex-shrink: 0; }
+.can-state > div { display: flex; flex-direction: column; }
+.can-state strong { font-family: var(--font-display); font-size: 1.05rem; }
+.can-state.locked > svg { color: var(--good); }
+.can-state.unlocked { border-color: color-mix(in srgb, var(--bad) 50%, transparent); background: color-mix(in srgb, var(--bad) 8%, var(--surface)); }
+.can-state.unlocked > svg, .can-state.dos > svg { color: var(--bad); }
+.can-state.dos { border-color: color-mix(in srgb, var(--warn) 50%, transparent); }
+.can-toggles { gap: 0.3rem; }
+.can-actions { display: flex; flex-direction: column; gap: 0.6rem; }
+.can-col-title { font-size: 0.72rem; font-weight: 700; letter-spacing: 0.07em; text-transform: uppercase; color: var(--muted); }
+.can-col-title.bad { color: #fb7185; margin-top: 0.3rem; }
+.can-custom { align-items: flex-end; }
+.can-custom .field:first-child { width: 80px; }
+.can-custom .grow { flex: 1; min-width: 140px; }
+.can-alerts { display: flex; flex-direction: column; gap: 0.3rem; }
+.can-alerts .tag { white-space: normal; }
+.can-explain { align-self: start; line-height: 1.6; }
+.can-log { max-height: 300px; overflow-y: auto; }
+.can-log table { font-size: 0.8rem; }
+.can-log td { padding: 0.35rem 0.7rem; white-space: nowrap; }
+.can-log td:nth-child(4), .can-log td:nth-child(5) { white-space: normal; }
+.can-log tr.attacker td { background: rgb(244 63 94 / 0.07) !important; }
+.can-log tr.lost td { opacity: 0.6; }
+.can-sec { color: var(--primary); }
+@container (max-width: 640px) { .canlab-top { grid-template-columns: 1fr; } }

@@ -1,0 +1,39 @@
+.ps-topo { display: flex; align-items: center; gap: 0.5rem; padding: 0.8rem; border-radius: 12px; background: var(--surface); border: 1px solid var(--border); }
+.ps-node { display: flex; align-items: center; gap: 0.5rem; padding: 0.45rem 0.65rem; border-radius: 9px; background: var(--bg-2); border: 1px solid var(--border-2); color: var(--primary); }
+.ps-node > span { display: flex; flex-direction: column; line-height: 1.25; color: var(--text); font-size: 0.82rem; }
+.ps-node .mono { font-size: 0.72rem; color: var(--muted); }
+.ps-fw { color: var(--warn); }
+.ps-wire { flex: 1; min-width: 1rem; height: 2px; background: var(--border-2); position: relative; overflow: hidden; border-radius: 2px; }
+.ps-wire.live span {
+  position: absolute; top: 0; left: -30%; width: 30%; height: 100%;
+  background: linear-gradient(90deg, transparent, var(--primary), transparent); animation: ps-flow 0.9s linear infinite;
+}
+@keyframes ps-flow { to { left: 100%; } }
+
+.ps-controls { align-items: flex-end; gap: 1rem; }
+.ps-seg-wrap { flex-wrap: wrap; }
+.ps .seg button:disabled { opacity: 0.5; }
+
+.ps-console { height: 270px; white-space: pre-wrap; word-break: normal; overflow-wrap: anywhere; }
+.ps-line { display: inline; }
+.ps-line.cmd { color: var(--text); font-weight: 600; }
+.ps-line.out { color: var(--primary-2); }
+.ps-line.in { color: var(--violet); }
+.ps-line.wait { color: var(--muted); font-style: italic; }
+.ps-line.res { color: var(--good); }
+.ps-cursor { color: var(--primary); animation: ps-blink 1s steps(2) infinite; }
+@keyframes ps-blink { 50% { opacity: 0; } }
+
+.ps-report { padding: 0.6rem 0.9rem; }
+.ps-table td, .ps-table th { white-space: nowrap; }
+
+.ps-states { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0.6rem; }
+.ps-states > div { padding: 0.7rem 0.8rem; border-radius: 10px; background: var(--surface); border: 1px solid var(--border); }
+.ps-states p { margin: 0.4rem 0 0; font-size: 0.86rem; color: var(--text-2); }
+
+@media (max-width: 680px) {
+  .ps-states { grid-template-columns: minmax(0, 1fr); }
+  .ps-topo { flex-direction: column; align-items: stretch; }
+  .ps-wire { width: 2px; height: 14px; flex: none; margin: 0 auto; min-width: 0; }
+  .ps-console { height: 230px; font-size: 0.74rem; }
+}

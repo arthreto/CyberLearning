@@ -1,0 +1,37 @@
+.xss-input { min-height: 70px; }
+.xss-presets { gap: 0.4rem; }
+.xss-presets .btn { padding: 0.35rem 0.7rem; font-size: 0.82rem; }
+.xss-presets .btn.active { border-color: color-mix(in srgb, var(--primary) 55%, var(--border)); color: var(--primary-2); }
+
+.xss-pane { display: grid; gap: 0.6rem; align-content: start; min-width: 0; padding: 0.9rem; border-radius: 12px; background: var(--surface); border: 1px solid var(--border); }
+.xss-pane.bad { border-color: color-mix(in srgb, var(--bad) 30%, var(--border)); }
+.xss-pane.good { border-color: color-mix(in srgb, var(--good) 30%, var(--border)); }
+.xss-pane > header { display: flex; flex-wrap: wrap; align-items: center; gap: 0.5rem; font-weight: 620; font-family: var(--font-display); }
+.xss-pane > p { margin: 0; }
+.xss-pane .console { margin: 0; }
+.xss-toggle { margin-left: auto; font-family: var(--font); font-weight: 500; }
+
+.xss-frame { width: 100%; height: 120px; border: 1px solid var(--border-2); border-radius: 9px; background: #0b0f18; display: block; }
+.xss-escaped {
+  padding: 10px 12px; min-height: 64px; border-radius: 9px; border: 1px solid var(--border-2); background: #0b0f18;
+  font-size: 0.9rem; color: var(--text); white-space: pre-wrap; overflow-wrap: anywhere;
+}
+
+.xss-verdicts { display: grid; gap: 0.4rem; }
+.xss-v { display: flex; gap: 0.45rem; align-items: flex-start; margin: 0; padding: 0.5rem 0.65rem; border-radius: 8px; font-size: 0.85rem; overflow-wrap: anywhere; }
+.xss-v svg { flex-shrink: 0; margin-top: 0.2rem; }
+.xss-v .mono { font-size: 0.8rem; }
+.xss-v.exec { background: #2a1118; color: #fecdd3; border: 1px solid #5b2330; }
+.xss-v.blocked, .xss-v.ok { background: #0d2219; color: #bbf7d0; border: 1px solid #1b4d36; }
+.xss-v.neutral { background: var(--surface-2); color: var(--text-2); border: 1px solid var(--border); }
+.xss-safe { font-size: 0.76rem !important; }
+.xss-text { color: var(--text-2); }
+
+.xss-seg { flex-wrap: wrap; align-self: flex-start; }
+.xss-payload { display: flex; gap: 0.5rem; align-items: stretch; }
+.xss-payload .console { flex: 1; min-width: 0; }
+.xss-raw { color: #fda4af; }
+
+@media (max-width: 520px) {
+  .xss-toggle { margin-left: 0; }
+}

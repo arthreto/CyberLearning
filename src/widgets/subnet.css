@@ -1,0 +1,36 @@
+.sn-input { font-size: 1rem; }
+.sn-presets { gap: 0.4rem; }
+.sn-preset { padding: 0.3rem 0.6rem; font-family: var(--mono); font-size: 0.76rem; font-weight: 500; }
+.sn-preset.active { border-color: color-mix(in srgb, var(--primary) 55%, var(--border)); color: var(--primary-2); }
+.sn-error { color: #fda4af; display: flex; align-items: center; gap: 0.45rem; }
+
+.sn-table th[scope='row'] { width: 42%; background: transparent; border-bottom: 1px solid var(--border); font-size: 0.85rem; color: var(--muted); font-weight: 550; }
+.sn-table td { overflow-wrap: anywhere; }
+.sn-table tr:last-child th { border-bottom: 0; }
+
+.sn-bin { display: grid; gap: 0.35rem; padding: 0.8rem 0.9rem; border-radius: 10px; background: #04070c; border: 1px solid var(--border); overflow-x: auto; }
+.sn-bin-legend { display: flex; flex-wrap: wrap; gap: 1rem; font-size: 0.78rem; color: var(--muted); margin-bottom: 0.2rem; }
+.sn-bin-legend span { display: inline-flex; align-items: center; gap: 0.35rem; }
+.sn-bin-legend i { width: 10px; height: 10px; border-radius: 3px; display: inline-block; }
+.sn-bin-legend i.net { background: var(--primary); }
+.sn-bin-legend i.host { background: var(--warn); }
+.sn-bin-row { display: grid; grid-template-columns: 11.5rem auto; align-items: center; gap: 0.6rem; }
+.sn-bin-label { font-size: 0.78rem; color: var(--muted); }
+.sn-bits { display: inline-flex; gap: 0.45rem; font-family: var(--mono); font-size: 0.82rem; letter-spacing: 0.02em; white-space: nowrap; }
+.sn-octet { display: inline-flex; }
+.sn-bits .net { color: var(--primary); }
+.sn-bits .host { color: var(--warn); opacity: 0.9; }
+
+.sn-split { display: grid; gap: 0.7rem; }
+.sn-split-field { min-width: 15rem; }
+.sn-split-field select { font-family: var(--mono); }
+.sn-subs td, .sn-subs th { white-space: nowrap; }
+.sn-subs tr.mine td { background: color-mix(in srgb, var(--primary) 9%, transparent); }
+.sn-subs tr.mine td:first-child { box-shadow: inset 3px 0 0 var(--primary); }
+
+@media (max-width: 560px) {
+  .sn-bin-row { grid-template-columns: minmax(0, 1fr); gap: 0.1rem; }
+  .sn-bits { gap: 0.3rem; font-size: 0.74rem; }
+  .sn-table th[scope='row'] { width: 48%; }
+  .sn-split-field { min-width: 0; width: 100%; }
+}

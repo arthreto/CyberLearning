@@ -1,0 +1,41 @@
+.jwt-block { display: grid; gap: 0.8rem; padding: 0.9rem; border-radius: 12px; background: var(--surface); border: 1px solid var(--border); }
+.jwt-block-head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0.3rem 0.8rem; }
+.jwt-block-head h4 { font-size: 0.98rem; }
+
+.jwt-token {
+  display: block; padding: 0.75rem 0.85rem; border-radius: 10px; background: #04070c; border: 1px solid var(--border);
+  font-family: var(--mono); font-size: 0.8rem; line-height: 1.55; word-break: break-all; color: var(--muted);
+}
+.jwt .jh { color: #fb7185; }
+.jwt .jp { color: #c4b5fd; }
+.jwt .js { color: #22d3ee; }
+.jwt-dot { display: inline-block; width: 9px; height: 9px; border-radius: 50%; vertical-align: 0.05em; background: currentColor; }
+.jwt-legend { margin: 0; }
+.jwt .console { margin: 0; }
+
+.jwt-editor { min-height: 150px; }
+.jwt-err { margin: 0; color: #fda4af; }
+.jwt-seg { flex-wrap: wrap; align-self: flex-start; }
+.jwt-resign { display: grid; gap: 0.6rem; }
+.jwt-guess { flex: 1; min-width: 12rem; }
+.jwt-resign .lab-row { align-items: flex-end; }
+.jwt-crack { max-height: 220px; }
+.jwt-crack .hit { color: var(--good); font-weight: 700; }
+
+.jwt-server { display: grid; gap: 0.6rem; align-content: start; padding: 0.9rem; border-radius: 12px; background: var(--surface); border: 1px solid var(--border); }
+.jwt-server.ok { border-color: color-mix(in srgb, var(--good) 35%, var(--border)); }
+.jwt-server.ko { border-color: color-mix(in srgb, var(--bad) 35%, var(--border)); }
+.jwt-server-head { display: flex; justify-content: space-between; align-items: center; gap: 0.5rem; }
+.jwt-server p { margin: 0; color: var(--text-2); }
+.jwt-code { font-size: 0.76rem; }
+.jwt-steps { list-style: none; margin: 0; padding: 0; display: grid; gap: 0.3rem; font-size: 0.85rem; }
+.jwt-steps li { display: flex; gap: 0.4rem; align-items: flex-start; color: var(--text-2); }
+.jwt-steps li svg { flex-shrink: 0; margin-top: 0.2rem; }
+.jwt-steps li.ok svg { color: var(--good); }
+.jwt-steps li.ko svg { color: var(--bad); }
+.jwt-session { padding-top: 0.5rem; border-top: 1px solid var(--border); }
+
+.jwt-notes { padding: 0.9rem 1rem; border-radius: 12px; background: var(--surface); border: 1px solid var(--border); }
+.jwt-notes h4 { display: flex; align-items: center; gap: 0.45rem; font-size: 0.98rem; margin-bottom: 0.5rem; color: var(--warn); }
+.jwt-notes ul { margin: 0; padding-left: 1.15rem; display: grid; gap: 0.4rem; font-size: 0.9rem; color: var(--text-2); }
+.jwt-hint { margin: 0; }
