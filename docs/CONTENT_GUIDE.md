@@ -50,6 +50,8 @@ export default mod;
 - 4 options en général, une seule bonne réponse sauf exception (alors `answer` est un tableau et l'énoncé le dit : « (plusieurs réponses) »).
 - Varier la position de la bonne réponse.
 - Les mauvaises options sont plausibles. Pas de « Toutes les réponses ci-dessus ».
+- **La bonne réponse ne doit pas se repérer sans connaître le sujet.** Les quatre options ont la même forme, le même niveau de détail et une longueur proche : chaque bonne réponse mesure entre 0,75 et 1,25 fois la longueur moyenne des mauvaises, et elle n'est la plus longue que dans 35 % des questions d'un module au maximum. La justification va dans `explain`, pas dans l'option.
+- Pas d'autre indice : la bonne option n'est pas la seule nuancée (« généralement ») face à des pièges absolus (« toujours », « jamais ») ; elle n'est pas la seule à reprendre les mots de l'énoncé.
 - `explain` dit pourquoi la bonne réponse est juste et, en une phrase, pourquoi le piège principal est faux.
 - Questions de compréhension et de mise en situation (« Un SOC observe… que faites-vous en premier ? »), pas seulement de la définition.
 
